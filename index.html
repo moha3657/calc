@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>حاسبة ذكية</title>
+  <meta name="description" content="حاسبة عمر ونسبة مئوية وقسط شهري مجانًا">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🔢 حاسبة ذكية</h1>
+
+<div class="box">
+  <h2>حساب العمر</h2>
+  <input type="date" id="birthDate">
+  <button onclick="calcAge()">احسب</button>
+  <p id="ageResult"></p>
+</div>
+
+<div class="box">
+  <h2>حساب النسبة المئوية</h2>
+  <input type="number" id="num" placeholder="الرقم">
+  <input type="number" id="percent" placeholder="النسبة %">
+  <button onclick="calcPercent()">احسب</button>
+  <p id="percentResult"></p>
+</div>
+
+<div class="box">
+  <h2>حساب القسط الشهري</h2>
+  <input type="number" id="price" placeholder="سعر المنتج">
+  <input type="number" id="down" placeholder="المقدم">
+  <input type="number" id="months" placeholder="عدد الشهور">
+  <button onclick="calcInstallment()">احسب</button>
+  <p id="installResult"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
